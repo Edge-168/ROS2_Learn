@@ -1,0 +1,8 @@
+build/
+install/
+log/
+*.pyc
+*.o
+*.a
+*.so
+*.exe
